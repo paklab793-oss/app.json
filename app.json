@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Committee Manager",
+    "slug": "committee-app-10",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.paklab.committeeapp"
+    }
+  }
+}
